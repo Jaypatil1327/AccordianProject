@@ -28,9 +28,6 @@ A key feature is the **multi-selection mode**—when enabled, multiple sections 
 ---
 
 ## Installation
-
-1. Clone the repository:
-
 ```bash
 git clone https://github.com/yourusername/react-accordion.git
 cd react-accordion
